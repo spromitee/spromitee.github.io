@@ -92,6 +92,9 @@ function addedLabel(iso){
   return mon+" "+(+m[3]);
 }
 
+const MON = {Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
+const addedKey = s => { s = String(s||""); let m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s); if (m) return (+m[2])*100 + (+m[3]); m = /^([A-Z][a-z]{2}) (\d{1,2})/.exec(s); return (m && m[1] in MON) ? MON[m[1]]*100 + (+m[2]) : -1; };
+
 function render(){
   const list = document.getElementById("list");
   let items = JOBS.map(j => ({...j, _a: effApplied(j)}));
@@ -102,7 +105,7 @@ function render(){
   if (TAB === "new") items = items.filter(j=>!j._a);
   if (TAB === "applied") items = items.filter(j=>j._a);
   if (Q) items = items.filter(j => ((j.title||"")+" "+(j.employer||"")+" "+(j.location||"")).toLowerCase().includes(Q));
-  if (SORT === "added") items.sort((a,b) => String(b.added||"").localeCompare(String(a.added||"")));
+  if (SORT === "added") items.sort((a,b) => addedKey(b.added)-addedKey(a.added));
   else items.sort((a,b) => (b.fit||0)-(a.fit||0));
   if (!items.length){ list.innerHTML = '<div class="empty">Nothing here.</div>'; return; }
   list.innerHTML = items.map(j => `
