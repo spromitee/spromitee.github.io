@@ -120,6 +120,15 @@ const panelsData: PanelItemData[] = [
         <SectionTitle icon={<BriefcaseIcon />} title="Professional Experience" />
         {[
 	  {
+            role: "Public Health Intern",
+            org: "Kaiser Permanente - Napa-Solano Public Health Internship Program, Vallejo, CA",
+            date: "Nov 2026 - Jun 2027",
+            points: [
+              "Supervised clinical research project examining pediatric food allergy practice patterns before and after a physician CME session (Jun 2026), including food allergy testing, diagnoses, epinephrine autoinjector prescriptions, and referrals to Allergy and Immunology.",
+              "Contributing to literature review, data collection and analysis, research interpretation, and dissemination through research presentations and a scientific manuscript for peer-reviewed submission."
+            ]
+          },
+	  {
             role: "Research Intern",
             org: "Kaiser Permanente - Vallejo Medical Center",
             date: "May 2025 - July 2025",
@@ -199,7 +208,7 @@ const panelsData: PanelItemData[] = [
         </div>
         <div className="p-3 bg-white/10 rounded-lg">
           <h4 className="font-semibold text-sky-100">Conference Presentation</h4>
-          <p className="text-gray-300 text-xs sm:text-sm">Oral Presentation, Society for Pediatric and Perinatal Epidemiologic Research (SPER) Annual Meeting, 2026: "Early-pregnancy bioactive lipids and gestational glucose homeostasis" (manuscript in preparation).</p>
+          <p className="text-gray-300 text-xs sm:text-sm">Oral Presentation, Society for Pediatric and Perinatal Epidemiologic Research (SPER) Annual Meeting, 2026: "Early-pregnancy bioactive lipids and gestational glucose homeostasis" (published in BMC Pregnancy and Childbirth, 2026).</p>
         </div>
         <div className="p-3 bg-white/10 rounded-lg">
           <h4 className="font-semibold text-sky-100">Research Physician/ Program Coordinator</h4>
@@ -209,6 +218,14 @@ const panelsData: PanelItemData[] = [
             <li>Conducted anemia awareness workshops for 69 adolescent girls.</li>
             <li>Guided discussions on menstrual health and hygiene.</li>
           </ul>
+        </div>
+        <div className="p-3 bg-white/10 rounded-lg">
+          <h4 className="font-semibold text-sky-100">Publication</h4>
+          <p className="text-gray-300 text-xs sm:text-sm">Promitee, Sumaita Kabir et al. "Early-pregnancy bioactive lipids and subtypes of gestational glucose homeostasis: a US cohort study." <em className="text-gray-400">BMC Pregnancy and Childbirth</em>, 2026.
+          <a href="https://doi.org/10.1186/s12884-026-10285-z" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:text-sky-200 ml-1 group">
+            DOI <LinkIcon className="inline w-3 h-3 group-hover:text-sky-200" />
+          </a>
+          </p>
         </div>
         <div className="p-3 bg-white/10 rounded-lg">
           <h4 className="font-semibold text-sky-100">Publication</h4>
